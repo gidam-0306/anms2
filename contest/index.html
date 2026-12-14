@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나의 월영야학 — 안명숙의 배움 이야기</title>
+<meta name="description" content="20년 차 디지털 교육 강사이자 가톨릭상지대학교 사회복지과 성인학습자 안명숙이 생성형 AI와 함께 만든 배움과 성장 이야기.">
+<meta property="og:title" content="나의 월영야학">
+<meta property="og:description" content="2026학년도 가톨릭상지대학교 성인학습자 AI 활용 학습경험 콘텐츠 공모전 출품작">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="night-hero.css">
+<link rel="stylesheet" href="contest.css">
+<script>document.documentElement.classList.add('js');</script>
+<script src="contest.js" defer></script>
+<script src="night-img.js" defer></script>
+<script src="contest-hero.js" defer></script>
+</head>
+<body class="cx">
+<div class="page">
+
+  <!-- NAV -->
+  <nav class="nav is-dark" data-nav>
+    <a class="nav__brand cx-badge" href="#top" aria-label="맨 위로"><span class="cx-badge__tag">2026</span><span class="cx-badge__txt">성인학습자 AI 공모전</span></a>
+    <div class="nav__links">
+      <a href="#top">홈</a>
+      <a href="#film">영상</a>
+      <span class="nav__cafe"><a href="#cafe">뮤직카페</a><button type="button" class="onair" data-onair aria-pressed="false" aria-label="배경음악 켜기"><i aria-hidden="true"></i><b>ON AIR</b></button></span>
+      <a href="#epilogue">에필로그</a>
+      <a href="#making">메이킹</a>
+    </div>
+  </nav>
+
+  <main>
+  <!-- 01. HERO : 낮 = 강사, 밤 = 학생 -->
+  <section class="nhero" id="top" data-nhero data-src="night.jpg">
+    <div class="nhero__scene" data-scene>
+      <canvas class="nhero__canvas" role="img" aria-label="달이 뜬 밤, 안동의 누각과 긴 다리, 물 위에 비치는 달빛"></canvas>
+      <div class="walker" data-walker role="img" aria-label="다리 위에서 손을 흔드는 안명숙 캐릭터">
+        <span class="walker__fig" data-part="fig">
+          <img class="walker__leg walker__leg--l" data-part="legL" src="walker-fLegL.webp" alt="">
+          <img class="walker__leg walker__leg--r" data-part="legR" src="walker-fLegR.webp" alt="">
+          <span class="walker__upper" data-part="upper">
+            <img src="walker-fBase.webp" alt="">
+            <img class="walker__pony" data-part="pony" src="walker-fPony.webp" alt="">
+            <span class="walker__lid walker__lid--l"></span><span class="walker__lid walker__lid--r"></span>
+            <img class="walker__armR" data-part="armR" src="walker-fArmR.webp" alt="">
+            <img class="walker__armL" data-part="armL" src="walker-fArmL.webp" alt="">
+            <span class="walker__raise" data-part="raise"><img src="walker-fRaise.webp" alt=""><img class="walker__hand" data-part="hand" src="walker-fHand.webp" alt=""></span>
+          </span>
+        </span>
+      </div>
+      <canvas class="nhero__rail" aria-hidden="true"></canvas>
+    </div>
+    <div class="nhero__shade" aria-hidden="true"></div>
+    <div class="nhero__dim" aria-hidden="true"></div>
+    <div class="nhero__content" data-hero-fade>
+      <div class="nhero__eyebrow"><span class="cx-when cx-when--night">가톨릭상지대학교 사회복지과 2학년</span><span class="cx-when cx-when--day">20년 차 디지털 교육 강사</span></div>
+      <h1 class="nhero__title cx-title">나의<br>월영야학</h1>
+      <p class="nhero__lead">낮에는 프리랜서 강사로 밤에는 사회복지학을 공부하는 <br>만학도 <strong class="nhero__name">안명숙</strong>의 배움 이야기</p>
+      <div class="nhero__controls">
+        <div class="nseg cx-seg" data-daynight data-cur="night" role="group" aria-label="낮의 프리랜서와 밤의 학생 바꾸기">
+          <span class="nseg__knob" aria-hidden="true"></span>
+          <button type="button" class="nseg__opt" data-go="day" aria-pressed="false"><span class="nseg__ico nseg__ico--sun" aria-hidden="true"></span>프리랜서</button>
+          <button type="button" class="nseg__opt" data-go="night" aria-pressed="true"><span class="nseg__ico nseg__ico--moon" aria-hidden="true"></span>학생</button>
+        </div>
+      </div>
+    </div>
+    <div class="nhero__cuewrap" data-cue><a href="#prologue" class="nhero__cue" aria-label="아래로 스크롤">SCROLL<span></span></a></div>
+  </section>
+
+  <!-- 02. PROLOGUE -->
+  <section class="cx-sec cx-prologue" id="prologue">
+    <div class="container cx-narrow">
+      <div class="cx-label reveal">Prologue · 시작</div>
+      <blockquote class="cx-quote reveal" style="--d:.08s">“우리,<br>한번 해볼까?”</blockquote>
+      <p class="cx-body reveal" style="--d:.16s">친목 모임에서 누군가 툭 던진 한마디였습니다. 10년 동안 프리랜서로 일하다, 그 호기심 하나로 <strong>다시 학생이 되기로</strong> 했습니다. 그렇게 가톨릭상지대학교 사회복지과의 문을 열었습니다.</p>
+    </div>
+  </section>
+
+  <!-- 영상 + 배움 별자리: 별이 이어질 때마다 그 시절의 영상이 재생됨 -->
+  <section class="cx-sec cx-stars" id="stars" data-film>
+    <div class="container">
+      <div class="journey__top">
+        <div class="cx-head reveal">
+          <div class="cx-label">Journey · 나의 배움 별자리</div>
+          <h2 class="cx-h">별 하나에<br>배움 하나.</h2>
+        </div>
+        <div class="sky reveal" data-sky style="--d:.08s">
+          <svg class="sky__svg" viewBox="0 0 1000 520" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
+            <g class="sky__dust" data-dust></g>
+            <g class="sky__lines" data-lines></g>
+          </svg>
+          <div class="sky__stars" data-starlist></div>
+          <div class="sky__done" data-done hidden>
+            <div class="sky__done-name">늦깎이 성장자리</div>
+            <div class="sky__done-sub">2025 – 2026 · 가톨릭상지대학교 사회복지과</div>
+          </div>
+        </div>
+      </div>
+      <div class="journey reveal" id="film" style="--d:.08s">
+        <div class="film__screen">
+          <video class="film__vid is-on" data-ep="0" src="film-1.mp4" poster="film-1.jpg" muted playsinline preload="auto" aria-label="1편 학교 도착: 차에서 시계를 보고 캠퍼스를 달려 강의실 문을 여는 장면"></video>
+          <video class="film__vid" data-ep="1" src="film-2.mp4" poster="film-2.jpg" muted playsinline preload="metadata" aria-label="2편 수업 중: 칠판 앞 교수님의 강의를 들으며 노트에 필기하는 장면"></video>
+          <video class="film__vid" data-ep="2" src="film-present.mp4" poster="film-present.jpg" muted playsinline preload="metadata" aria-label="3편 발표: 다솜손길 팀으로 사회복지공동모금회 배분신청서를 발표하는 장면"></video>
+          <video class="film__vid" data-ep="3" src="film-practice.mp4" poster="film-practice.jpg" muted playsinline preload="metadata" aria-label="4편 현장 실습: 주간활동센터에서 어르신들과 함께 만들기 활동을 하는 장면"></video>
+          <video class="film__vid" data-ep="4" src="film-3.mp4" poster="film-3.jpg" muted playsinline preload="metadata" aria-label="5편 졸업을 향해: 과목 이름이 새겨진 계단을 올라 졸업 아치 앞에서 손을 흔드는 장면"></video>
+          <div class="film__cap" aria-live="polite"><span class="film__cap-no" data-cap-no>EPISODE 01</span><span class="film__cap-t" data-cap-t>학교 도착</span></div>
+          <div class="film__ctrl">
+            <button type="button" class="film__btn" data-play aria-label="일시정지"><span class="film__ico film__ico--pause" aria-hidden="true"></span></button>
+            <button type="button" class="film__btn film__btn--snd" data-sound aria-pressed="false"><span class="film__ico film__ico--snd" aria-hidden="true"></span><span data-sound-t>소리 켜기</span></button>
+          </div>
+        </div>
+      </div>
+      <ol class="film__eps journey__eps">
+          <li><button type="button" class="ep is-on" data-go-ep="0"><span class="ep__thumb" style="background-image:url(film-1.jpg)"></span><span class="ep__txt"><span class="ep__no">01</span><b>학교 도착</b><span class="ep__d">오늘도 헐레벌떡, 강의실 문을 열다</span></span><span class="ep__bar"><i data-bar></i></span></button></li>
+          <li><button type="button" class="ep" data-go-ep="1"><span class="ep__thumb" style="background-image:url(film-2.jpg)"></span><span class="ep__txt"><span class="ep__no">02</span><b>수업 중</b><span class="ep__d">20년 만에 다시 앉은 학생 의자</span></span><span class="ep__bar"><i data-bar></i></span></button></li>
+          <li><button type="button" class="ep" data-go-ep="2"><span class="ep__thumb" style="background-image:url(film-present.jpg)"></span><span class="ep__txt"><span class="ep__no">03</span><b>발표</b><span class="ep__d">다솜손길 팀, 배분신청서를 발표하다</span></span><span class="ep__bar"><i data-bar></i></span></button></li>
+          <li><button type="button" class="ep" data-go-ep="3"><span class="ep__thumb" style="background-image:url(film-practice.jpg)"></span><span class="ep__txt"><span class="ep__no">04</span><b>현장 실습</b><span class="ep__d">주간활동센터에서 어르신들과 함께</span></span><span class="ep__bar"><i data-bar></i></span></button></li>
+          <li><button type="button" class="ep" data-go-ep="4"><span class="ep__thumb" style="background-image:url(film-3.jpg)"></span><span class="ep__txt"><span class="ep__no">05</span><b>졸업을 향해</b><span class="ep__d">과목 하나하나가 계단이 되어</span></span><span class="ep__bar"><i data-bar></i></span></button></li>
+        </ol>
+    </div>
+  </section>
+
+
+
+  <!-- 07-1. MUSIC CAFE : 쉬어 가는 페이지 (5곡 플레이리스트) -->
+  <section class="cx-sec cafe" id="cafe" data-cafe>
+    <div class="cafe__lamp" aria-hidden="true"></div>
+    <div class="container">
+      <div class="cx-head cafe__head reveal">
+        <div class="cx-label">Music Café · 쉬어 가는 페이지</div>
+        <h2 class="cx-h">휴식이 되어주는<br>나만의 음악을 만들다</h2>
+        <p class="cx-lead"><strong>Suno AI로 만든 음악</strong></p>
+      </div>
+      <div class="cafe__stage reveal" style="--d:.08s">
+        <!-- 턴테이블: 재생하면 레코드가 돌고 바늘이 내려옴 -->
+        <div class="deck" data-deck>
+          <div class="deck__plinth">
+            <div class="deck__platter">
+              <div class="vinyl" data-vinyl>
+                <div class="vinyl__label" data-label style="background-image:url(cafe-1.jpg)"></div>
+                <div class="vinyl__hole"></div>
+              </div>
+            </div>
+            <div class="arm" aria-hidden="true"><div class="arm__base"></div><div class="arm__bar"><div class="arm__head"></div></div></div>
+            <div class="deck__led" aria-hidden="true"></div>
+          </div>
+          <div class="cup" aria-hidden="true"><span class="cup__steam"></span><span class="cup__steam"></span><span class="cup__steam"></span><span class="cup__body"></span></div>
+        </div>
+        <!-- 지금 재생 중 + 플레이리스트 -->
+        <div class="player">
+          <div class="player__now">
+            <div class="player__tag"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span data-state>NOW PLAYING</span></div>
+            <div class="player__title" data-title>Whispered Fields</div>
+            <div class="player__artist">gidam · Suno AI 작곡 · <span data-no>Track 01</span></div>
+          </div>
+          <div class="player__time">
+            <span data-cur>0:00</span>
+            <input class="player__seek" type="range" min="0" max="1000" value="0" step="1" data-seek aria-label="재생 위치">
+            <span data-dur>4:39</span>
+          </div>
+          <div class="player__ctrl">
+            <button type="button" class="pbtn" data-prev aria-label="이전 곡"><span class="pico pico--prev"></span></button>
+            <button type="button" class="pbtn pbtn--main" data-toggle aria-label="재생"><span class="pico pico--play" data-pico></span></button>
+            <button type="button" class="pbtn" data-next aria-label="다음 곡"><span class="pico pico--next"></span></button>
+          </div>
+          <ol class="plist" data-plist></ol>
+        </div>
+      </div>
+      <audio data-audio preload="metadata"></audio>
+    </div>
+  </section>
+
+  <!-- 08. EPILOGUE -->
+  <section class="cx-sec cx-end">
+    <div class="container cx-narrow">
+      <div class="cx-moon" aria-hidden="true"></div>
+      <h2 class="cx-quote cx-quote--end reveal">오늘도,<br>강의실로.</h2>
+      <p class="cx-body cx-body--c reveal" style="--d:.1s">배움은 결국 <strong>나를 성장시키는 다리</strong>였어요.</p>
+    </div>
+  </section>
+
+  <!-- 08-1. 쉬어 가는 빈 밤 페이지 (에필로그와 AI 사이) -->
+  <section class="cx-pause" id="epilogue">
+    <div class="cx-moon cx-pause__moon reveal" aria-hidden="true"></div>
+    <div class="cx-label reveal" style="--d:.1s">Epilogue · 에필로그</div>
+  </section>
+
+  <!-- 05. AI : 학습 동반자 -->
+  <section class="cx-sec cx-ai" id="ai">
+    <div class="container">
+      <div class="cx-head reveal">
+        <div class="cx-label">With AI · 나의 야간 스터디 메이트</div>
+        <h2 class="cx-h">나의 공부,<br>과외 선생님이 되어준 AI.</h2>
+        <p class="cx-lead">언제, 어디서든. 생성형 AI는 정답을 대신 써 주는 도구가 아니라,<br><strong>질문을 받아 주는 스터디 메이트</strong>였습니다.</p>
+      </div>
+      <div class="cx-ai__grid">
+        <article class="cx-card reveal">
+          <div class="cx-card__no">01 · 이해</div>
+          <h3 class="cx-card__title">어려운 개념을<br>내 언어로</h3>
+          <p class="cx-card__body">수업에서 놓친 사회복지 이론과 용어를 “강사인 내가 어르신께 설명하듯 쉽게” 다시 풀어 달라고 했습니다.</p>
+          <div class="chat"><p class="chat__me">‘사회적 지지’를 어르신 교실 예시로 설명해 줘.</p><p class="chat__ai">스마트폰을 처음 배우실 때 옆에서 함께 눌러 주는 손주처럼…</p></div>
+        </article>
+        <article class="cx-card reveal" style="--d:.06s">
+          <div class="cx-card__no">02 · 과제</div>
+          <h3 class="cx-card__title">목차는 함께,<br>내용은 내 경험으로</h3>
+          <p class="cx-card__body">과제의 뼈대와 빠진 관점을 AI와 점검하고, 본문은 20년 현장에서 만난 사람들의 이야기로 채웠습니다.</p>
+          <div class="chat"><p class="chat__me">이 보고서 목차에서 빠진 관점이 있을까?</p><p class="chat__ai">대상자의 디지털 접근성 관점을 추가해 보면…</p></div>
+        </article>
+        <article class="cx-card reveal" style="--d:.12s">
+          <div class="cx-card__no">03 · 시험 준비</div>
+          <h3 class="cx-card__title">요약 노트와<br>나만의 퀴즈</h3>
+          <p class="cx-card__body">출퇴근길에 볼 수 있게 핵심 요약을 만들고, AI가 내 주는 예상 문제로 스스로를 시험했습니다.</p>
+          <div class="chat"><p class="chat__me">3주차 내용으로 객관식 5문제 내 줘. 정답은 나중에!</p><p class="chat__ai">1. 다음 중 사회복지 실천의 기본 원칙이 아닌 것은?</p></div>
+        </article>
+      </div>
+      <div class="cx-rule reveal">
+        <div class="cx-rule__title">나와 한 약속</div>
+        <ul class="cx-rule__list">
+          <li>AI의 답은 <strong>교재와 강의로 한 번 더 확인</strong>한다.</li>
+          <li>제출하는 글은 <strong>내 경험과 내 문장</strong>으로 쓴다.</li>
+          <li>모를 때는 AI보다 <strong>교수님과 동기에게 먼저</strong> 묻는다.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06. MAKING : 이 작품을 만든 과정 (맨 끝) -->
+  <section class="cx-sec cx-making" id="making">
+    <div class="container">
+      <div class="cx-head reveal">
+        <div class="cx-label">Making · 이 작품도 AI와 함께</div>
+        <h2 class="cx-h">코드 한 줄 몰라도,<br>대화로 만들었습니다.</h2>
+        <p class="cx-lead">지금 보고 계신 이 화면은 제가 AI와 한국어로 대화하며 만든 웹사이트입니다. 그 과정 자체가 또 하나의 수업이었습니다.</p>
+      </div>
+      <ol class="steps">
+        <li class="step reveal"><span class="step__n">1</span><div><b>상상하기</b><p>“달밤의 다리 위에서 내가 손을 흔들면 좋겠어.” 머릿속 장면을 말로 설명했습니다.</p></div></li>
+        <li class="step reveal" style="--d:.05s"><span class="step__n">2</span><div><b>그리기</b><p>제 사진을 바탕으로 <strong>Gemini</strong>로 캐릭터를 만들고, 안동의 다리 풍경을 선화로 준비했습니다.</p></div></li>
+        <li class="step step--fail reveal" style="--d:.1s"><span class="step__n">3</span><div><b>실패하기</b><p>캐릭터가 다리를 걸어오게 하려다 얼굴이 깨지고 팔다리가 어색해졌습니다. 수십 번을 고쳐도 마음에 들지 않았습니다.</p></div></li>
+        <li class="step reveal" style="--d:.15s"><span class="step__n">4</span><div><b>방향 바꾸기</b><p>걷기를 내려놓고 “제자리에서 손을 흔드는 나”로 바꾸었습니다. 오히려 더 저다워졌습니다.</p></div></li>
+        <li class="step reveal" style="--d:.2s"><span class="step__n">5</span><div><b>완성하기</b><p>낮과 밤, 해와 달, 별자리까지. 고치고 또 고친 끝에 오늘의 화면이 되었습니다.</p></div></li>
+      </ol>
+      <ul class="tools reveal">
+        <li class="tool"><span class="tool__k">그림 · 영상</span><b>Gemini</b><span>제 모습을 닮은 캐릭터와 대학생활 영상 다섯 편</span></li>
+        <li class="tool"><span class="tool__k">영상 편집</span><b>Vrew</b><span>대학생활 영상을 다듬고 완성한 편집</span></li>
+        <li class="tool"><span class="tool__k">음악</span><b>Suno</b><span>뮤직 카페에 흐르는 다섯 곡의 음악</span></li>
+        <li class="tool"><span class="tool__k">웹사이트</span><b>Claude</b><span>한국어 대화만으로 만든 이 웹사이트의 화면과 움직임</span></li>
+      </ul>
+    </div>
+  </section>
+  </main>
+
+  <footer class="cx-foot">
+    <div class="container cx-foot__in">
+      <div><b>안명숙</b> · 가톨릭상지대학교 사회복지과 2학년</div>
+      <div>2026학년도 성인학습자 AI 활용 학습경험 콘텐츠 공모전 출품작</div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
